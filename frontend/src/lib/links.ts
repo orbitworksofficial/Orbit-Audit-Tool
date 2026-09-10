@@ -17,7 +17,7 @@
  */
 export const CALENDLY_URL =
   process.env.NEXT_PUBLIC_CALENDLY_URL ??
-  'https://calendly.com/orbitworksofficial01/30min';
+  'https://calendly.com/hello-orb-itworks/30min';
 
 export const CONTACT_EMAIL = 'hello@orb-itworks.com';
 

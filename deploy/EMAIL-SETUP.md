@@ -54,7 +54,7 @@ systemctl restart orbit-web
 Every booking button points here:
 
 ```
-https://calendly.com/orbitworksofficial01/30min
+https://calendly.com/hello-orb-itworks/30min
 ```
 
 This is now the built-in default, so the buttons work even if the variable is
@@ -62,7 +62,7 @@ never set. To point them somewhere else, set it in **both** `.env.local` files
 (local and server):
 
 ```
-NEXT_PUBLIC_CALENDLY_URL=https://calendly.com/orbitworksofficial01/30min
+NEXT_PUBLIC_CALENDLY_URL=https://calendly.com/hello-orb-itworks/30min
 ```
 
 This one is `NEXT_PUBLIC_`, so it is baked in at build time — the server needs
