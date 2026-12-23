@@ -13,13 +13,13 @@ def get_dataforseo_auth():
         return None
     return (login, password)
 
-async def dataforseo_post(endpoint: str, payload: List[Dict]) -> dict:
+async def dataforseo_post(endpoint: str, payload: List[Dict], timeout: float = 45.0) -> dict:
     auth = get_dataforseo_auth()
     if not auth:
         raise Exception("DataForSEO credentials missing")
         
     url = f"https://api.dataforseo.com/v3/{endpoint}"
-    async with httpx.AsyncClient(auth=auth, timeout=45.0) as client:
+    async with httpx.AsyncClient(auth=auth, timeout=timeout) as client:
         response = await client.post(url, json=payload)
         response.raise_for_status()
         return response.json()
